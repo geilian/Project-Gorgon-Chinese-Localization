@@ -1406,6 +1406,8 @@
 	"skill_SushiPreparation_AdvancementHints_70": "To earn more XP in Sushi Preparation, speak with Moku in Povus (note: Povus town's level must be 5+ for Moku to arrive)",
 	"skill_SushiPreparation_Description": "A sub-skill of Cooking used in the creation of delicious fish meals.",
 	"skill_SushiPreparation_Name": "Sushi Preparation",
+	"skill_Swimming_AdvancementHints_50": "To earn more XP in Swimming, gain favor with Solata in Sun Vale.",
+	"skill_Swimming_AdvancementHints_60": "To earn more XP in Swimming, gain favor with Solata in Sun Vale.",
 	"skill_Swimming_Description": "Moving and functioning underwater.\n\nWhile all heroes have basic competence in swimming, this skill represents extraordinary swimming proficiency... proficiency that can only be learned via deadly underwater combat!",
 	"skill_Swimming_Name": "Swimming",
 	"skill_Sword_AdvancementHints_50": "To earn more XP in Sword, gain favor with Janet Lews in Kur Mountains.",
